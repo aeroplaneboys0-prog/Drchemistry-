@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Chemistry",
+  "description": "Interactive chemistry study companion with structured notes, periodic table, reaction glossary, and practice quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
